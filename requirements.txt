@@ -1,0 +1,12 @@
+# Drone FMV Viewer — Dépendances Python
+# Testé avec Python 3.11+
+
+# Lecture vidéo / démuxage MPEG-TS
+av>=12.0.0
+
+# Interface graphique
+PyQt6>=6.7.0
+PyQt6-WebEngine>=6.7.0
+
+# Parsing KLV / MISB ST 0601
+klvdata>=0.5.0
